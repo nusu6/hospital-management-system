@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctors Page</title>
+  <link rel="icon" type="image/png" href="hospital.webp">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f8fb;
+      color: #333;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background-color: #343a40;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    /* Card Container */
+    .card-container {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding: 30px;
+      place-items: center;
+    }
+
+    /* Individual Cards */
+    .card {
+      width: 300px;  
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      text-align: left;
+      padding: 30px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+      text-decoration: none;
+      color: #333;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    .card img {
+      width: 50px;
+      height: 50px;
+      border-radius: 65%;
+      object-fit: cover;
+    }
+
+    /* Bottom Bar */
+    .bottom-bar {
+      background-color: #00254a;
+      color: white;
+      padding: 25px;
+      text-align: center;
+      font-size: 18px;
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">Doctors Type</div>
+
+  <!-- Card Section -->
+  <div class="card-container">
+    <a href="medicine.html" class="card">
+      <img src="medicine.jpg" alt="Medicine">
+      Medicine
+    </a>
+    <a href="Gynecologist.html" class="card">
+      <img src="gynecology.jpg" alt="Gynecologist">
+      Gynecologist
+    </a>
+    <a href="neurologist.html" class="card">
+      <img src="neurology.jpeg" alt="Neurologist">
+      Neurologist
+    </a>
+    <a href="Endocrinologist.html" class="card">
+      <img src="endocrynology.jpg" alt="Endocrinologist">
+      Endocrinologist
+    </a>
+    <a href="Cardiologist.html" class="card">
+      <img src="cardio.jpeg" alt="Cardiologist">
+      Cardiologist
+    </a>
+    <a href="Dermatologist.html" class="card">
+      <img src="Dermatology.jpg" alt="Dermatologist">
+      Dermatologist
+    </a>
+    <a href="Orthopedic.html" class="card">
+      <img src="orthopedic.webp" alt="Orthopedic">
+      Orthopedic
+    </a>
+    <a href="Pediatrician.html" class="card">
+      <img src="pediatrician.webp" alt="Pediatrician">
+      Pediatrician
+    </a>
+    </a>
+    <a href="Nutritionist.html" class="card">
+      <img src="nutritionist.jpg" alt="Nutritionist">
+      Nutritionist
+    </a>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="bottom-bar">About</div>
+
+</body>
+
+</html>

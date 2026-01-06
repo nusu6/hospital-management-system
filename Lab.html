@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blue Rose Hospital - Laboratory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f5f8fa;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .lab-header {
+      background-image: url('lab banner.webp');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .lab-header h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+    }
+    .lead {
+  color: rgb(147, 150, 164);
+}
+
+    .section-title {
+      font-weight: bold;
+      font-size: 1.8rem;
+      margin-top: 40px;
+      margin-bottom: 20px;
+      border-left: 5px solid #0d6efd;
+      padding-left: 15px;
+    }
+
+    .instrument-card {
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+      border: none;
+      transition: transform 0.2s;
+    }
+
+    .instrument-card:hover {
+      transform: scale(1.02);
+    }
+
+    .instrument-card img {
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .pricing-table th {
+      background-color: #0d6efd;
+      color: white;
+    }
+
+    .footer {
+  background-color: #001e3d;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;     
+   width:100%;
+}
+
+
+  </style>
+</head>
+<body>
+
+  <!-- Banner -->
+  <div class="lab-header">
+    <h1>Blue Rose Hospital Laboratory</h1>
+    <p class="lead" >Equipped with modern technology to ensure accurate and fast test results</p>
+  </div>
+
+  <div class="container my-5">
+
+    <!-- Instruments Section -->
+    <h2 class="section-title">🔬 Lab Equipment & Technology</h2>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="card instrument-card">
+          <img src="hematology.jpeg" class="card-img-top" alt="Hematology Analyzer">
+          <div class="card-body">
+            <h5 class="card-title">Hematology Analyzer</h5>
+            <p class="card-text">Performs full blood count, hemoglobin, and differential white cell analysis.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card instrument-card">
+          <img src="biochem.jpeg" class="card-img-top" alt="Biochemistry Analyzer">
+          <div class="card-body">
+            <h5 class="card-title">Biochemistry Analyzer</h5>
+            <p class="card-text">Tests liver/kidney function, sugar levels, lipid profiles, and more.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card instrument-card">
+          <img src="ecg.jpeg" class="card-img-top" alt="ECG Machine">
+          <div class="card-body">
+            <h5 class="card-title">ECG Machine</h5>
+            <p class="card-text">Captures heart rhythms for early detection of cardiovascular issues.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card instrument-card">
+          <img src="microscope.jpeg" class="card-img-top" alt="Microscope">
+          <div class="card-body">
+            <h5 class="card-title">Digital Microscope</h5>
+            <p class="card-text">Used for parasite detection, blood smear, sputum tests and more.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card instrument-card">
+          <img src="elisa.jpeg" class="card-img-top" alt="ELISA Reader">
+          <div class="card-body">
+            <h5 class="card-title">ELISA Reader</h5>
+            <p class="card-text">For detecting diseases like HIV, Hepatitis B, C, and other antibodies.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card instrument-card">
+          <img src="urine.jpeg" class="card-img-top" alt="Urine Analyzer">
+          <div class="card-body">
+            <h5 class="card-title">Urine Analyzer</h5>
+            <p class="card-text">Tests for glucose, ketones, protein, bilirubin and other urine components.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+   <!-- Test Price List -->
+<h2 class="section-title mt-5">💰 Test Pricing List</h2>
+
+<div class="table-responsive">
+  <table class="table table-bordered pricing-table">
+    <thead class="table-dark">
+      <tr>
+        <th>Category</th>
+        <th>Test Name</th>
+        <th>Price (৳)</th>
+        <th>Preparation</th>
+      </tr>
+    </thead>
+    <tbody>
+     
+      <tr class="table-primary">
+        <td rowspan="2"><strong>Heart</strong></td>
+        <td>ECG</td>
+        <td>300</td>
+        <td>Wear loose clothing</td>
+      </tr>
+      <tr>
+        <td>Echocardiogram (ECHO)</td>
+        <td>1500</td>
+        <td>No caffeine 4 hours prior</td>
+      </tr>
+
+   
+      <tr class="table-success">
+        <td rowspan="2"><strong>Kidney</strong></td>
+        <td>Kidney Function Test (KFT)</td>
+        <td>850</td>
+        <td>No fasting required</td>
+      </tr>
+      <tr>
+        <td>Urine Albumin</td>
+        <td>180</td>
+        <td>Morning sample preferred</td>
+      </tr>
+
+   
+      <tr class="table-warning">
+        <td rowspan="2"><strong>Liver</strong></td>
+        <td>Liver Function Test (LFT)</td>
+        <td>900</td>
+        <td>Overnight fasting recommended</td>
+      </tr>
+      <tr>
+        <td>Serum Bilirubin</td>
+        <td>400</td>
+        <td>No fasting required</td>
+      </tr>
+
+      
+      <tr class="table-info">
+        <td rowspan="3"><strong>Blood</strong></td>
+        <td>Complete Blood Count (CBC)</td>
+        <td>400</td>
+        <td>No fasting required</td>
+      </tr>
+      <tr>
+        <td>Blood Sugar (Fasting/Random)</td>
+        <td>200</td>
+        <td>8 hours fasting</td>
+      </tr>
+      <tr>
+        <td>HIV (ELISA)</td>
+        <td>500</td>
+        <td>Consent required</td>
+      </tr>
+
+   
+      <tr class="table-secondary">
+        <td rowspan="2"><strong>Physical Exam</strong></td>
+        <td>Urine Routine & Microscopic</td>
+        <td>150</td>
+        <td>Midstream morning sample</td>
+      </tr>
+      <tr>
+        <td>Stool Test</td>
+        <td>200</td>
+        <td>Collect in clean container</td>
+      </tr>
+
+     
+      <tr class="table-light">
+        <td rowspan="2"><strong>Eye</strong></td>
+        <td>Eye Pressure Test (Tonometry)</td>
+        <td>350</td>
+        <td>No contact lenses</td>
+      </tr>
+      <tr>
+        <td>Visual Acuity Test</td>
+        <td>250</td>
+        <td>No preparation</td>
+      </tr>
+
+      
+      <tr class="table-danger">
+        <td rowspan="2"><strong>Skin</strong></td>
+        <td>Allergy Test (Patch)</td>
+        <td>1200</td>
+        <td>Do not apply cream/lotion</td>
+      </tr>
+      <tr>
+        <td>Fungal Culture</td>
+        <td>600</td>
+        <td>Clean area before test</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+  <div class="footer">
+    <p>&copy; 2025 Blue Rose Hospital | All rights reserved</p>
+  </div>
+
+</body>
+</html>

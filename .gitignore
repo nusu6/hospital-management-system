@@ -1,0 +1,15 @@
+# PHP dependencies
+/vendor/
+
+# Node dependencies (if any)
+/node_modules/
+
+# Environment file
+.env
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# Log files
+*.log

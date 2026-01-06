@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Management System</title>
+    <link rel="icon" type="image/png" href="hospital.webp">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        .top-banner img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 0;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .main-section {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .content-wrapper {
+            display: flex;
+            flex-grow: 1;
+        }
+
+        .sidebar {
+            width: 400px;
+            background: #001022;
+            color: white;
+            padding: 25px;
+            min-height: 100vh;
+            box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar h3 {
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .sidebar a:hover {
+            background: #04376e;
+            padding-left: 20px;
+        }
+
+        .main-content {
+            flex-grow: 1;
+            padding: 40px;
+            text-align: center;
+            background: #8cdcff;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            margin: 20px;
+        }
+
+        h2 {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #343a40;
+        }
+
+        .about-us {
+            background-color: #001e3d;
+            color: white;
+            padding: 15px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+
+        .about-text {
+            display: inline-block;
+            animation: slideText 30s linear infinite;
+            text-overflow: ellipsis;
+            overflow: hidden;
+            white-space: nowrap;
+            width: 90%;
+        }
+        @keyframes slideText {
+            0%{
+                transform: translateX(100%);
+            }
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+
+        .features {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+
+        .feature-box {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 30%;
+        }
+        .feature-box img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        .feature-box h4 {
+            color: #001e3d;
+            font-weight: bold;
+        }
+
+        .feature-box p {
+            font-size: 1rem;
+            color: #555;
+        }
+
+         .popup {
+      display: none;
+      position: fixed;
+      top: 30%;
+      left: 40%;
+      width: 500px;
+      height: 300px;
+      background-color: #fff;
+      border: 2px solid #02274f;
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+      border-radius: 10px;
+      padding: 40px;
+      z-index: 1000;
+    }
+
+    .popup button {
+     
+      padding: 5px 10px;
+      background-color: #b4d9ff;
+    }
+
+    .overlay {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw; height: 100vh;
+      background-color: rgba(0,0,0,0.4);
+      z-index: 999;
+    }
+    </style>
+</head>
+
+<body>
+    <div class="top-banner">
+        <img src="hospital.webp" alt="Hospital">
+    </div>
+
+    <div class="main-section">
+        <div class="content-wrapper">
+            <div class="sidebar">
+                <h3>Blue Rose Hospital</h3>
+                <a href="login.php">👨‍💼 Login Profile</a>
+                <a href="Dashboard.php">🏥 Dashboard</a> 
+                <a href="admin_login.php">👨‍💼 Admin</a> 
+                <a href="Doctors.html">👨‍⚕️ Doctors</a>
+                <a href="Patients.php">🧑‍🤝‍🧑 Patients</a>
+                 <a href="Lab.html">🔬 Lab</a>
+                <a href="Billing.php">💰 Billing</a>
+                <a href="Logout.html">🔐 Logout</a>
+                 <a href="Feedback.html">🏥 Feedback</a>
+                 
+               
+            </div>
+
+            <div class="main-content">
+                <h2>Welcome to Blue Rose Hospital</h2>
+                <div class="features">
+                   
+                     <div class="feature-box" >
+                        <h4>🏥 24/7 Emergency</h4>
+                        <p>We provide round-the-clock emergency medical care for all patients.</p>
+                        <img src="Emergency.jpg" alt="Emergency Service">
+                     </div>
+                     
+                    <div class="feature-box">
+                        <h4>👨‍⚕️ Experienced Doctors</h4>
+                        <p>Our team consists of highly qualified and experienced medical professionals.</p>
+                        <img src="Doctorspic.jpg" alt="Experienced Doctors">
+                    </div>
+                    <div class="feature-box">
+                        <h4>💉 Advanced Treatment</h4>
+                        <p>We offer the latest medical treatments with state-of-the-art technology.</p>
+                        <img src="treatment.jpg" alt="Advanced Treatment">
+                    </div>
+                    </div>
+                    <div class="features">
+                     <div class="feature-box">
+                        <h4> Our Address</h4>
+                        <p>Old North Jail khana road,<br> Opposite of Govt. Girls High School,<br>Bagerhat </p>
+                        <img src="hospital.webp" alt="Our address">
+                     </div>
+                      <div class="feature-box" onclick="showPopup()">
+                        <h4>🏥 Ambulance Service</h4>
+                        <p>We provide round-the-clock emergency ambulance service in town.<br>
+                            <u><b>Click box for Mobile numbers.</b></u></p>
+                        <img src="ambulance.avif" alt="Emergency Service">
+                     </div>
+                     <div class="overlay" id="overlay" onclick="hidePopup()"></div>
+
+                        <div class="popup" id="popupBox">
+                             <p><b>Ambulance Numbers:</b><br><b>
+                            1.AB-1 : +8801912-345678<br>
+                            2.AB-2 : +8801900-000000<br>
+                            3.AB-3 : +8801900-123000</b></p>
+                             <button onclick="hidePopup()">Close</button>
+                         </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="about-us">
+            <div class="about-text">Blue Rose Hospital provides excellent healthcare with modern facilities and compassionate care.</div>
+        </div>
+    </div>
+
+     <script>
+                                  function showPopup() {
+                                  document.getElementById('popupBox').style.display = 'block';
+                                  document.getElementById('overlay').style.display = 'block';
+                                 }
+
+                                  function hidePopup() {
+                                  document.getElementById('popupBox').style.display = 'none';
+                                  document.getElementById('overlay').style.display = 'none';
+                                 }
+                                 </script>
+</body>
+</html>

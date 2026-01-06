@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Logout</title>
+  <link rel="icon" type="image/png" href="hospital.webp" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f8fb;
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+    }
+
+    .logout-box {
+      background-color: #fff;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      width: 350px;
+    }
+
+    .logout-box h2 {
+      margin-bottom: 20px;
+      color: #343a40;
+    }
+
+    .logout-btn {
+      background-color: #040485;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s;
+    }
+
+    .logout-btn:hover {
+      background-color: #51abff;
+    }
+
+    .home-link {
+      display: block;
+      margin-top: 20px;
+      color: #205b03;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    .home-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="logout-box">
+    <h2>You are about to log out</h2>
+    <form id="logoutForm" action="logout.php" method="post">
+      <button class="logout-btn" type="submit">Logout</button>
+    </form>
+    <a href="home.html" class="home-link">Cancel and go back to Home</a>
+  </div>
+
+  <script>
+    // Add confirmation popup on logout
+    const logoutForm = document.getElementById('logoutForm');
+    logoutForm.addEventListener('submit', function (event) {
+      const confirmLogout = confirm("Are you sure you want to logout?");
+      if (!confirmLogout) {
+        event.preventDefault(); // Stop form submission if cancelled
+      }
+    });
+  </script>
+</body>
+
+</html>
